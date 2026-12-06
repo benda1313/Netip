@@ -1,5 +1,22 @@
 # Changelog
 
+## 10.8
+- Dark mode; NetLogin tab for quick sign-in to device web interfaces (Chrome / Edge / IE).
+- Window fits the screen (also 1366x768 / 125%) and remembers its size and position.
+- Renaming a site keeps its vault passwords; a failed site switch restores the previous settings.
+
+## 10.6 – 10.7
+- New look: dark-blue "network tester" display for the current address, one accent colour per site, short toast messages.
+- Passwords: SSH and cameras use only the active site's passwords; ONVIF sends a password only to the camera's own address; no retries after a wrong password (prevents lockouts); read-only SSH cannot be bypassed.
+- Data: a damaged sites / settings / map file is kept (copied) instead of overwritten; atomic writes; CSV export works while the file is open in Excel.
+- Batch camera IP change stays inside the segment and validates the mask; one failing camera does not stop the rest.
+
+## 10.5
+- Cameras across VLANs: direct identification through the router (Web / ONVIF / RTSP), router ARP over SNMP (3 MIB layouts), direct sweep fallback.
+- Automatic identification never sends a password as plain text (Digest only) and tries it once.
+- Huge ranges (e.g. 10.0.0.0/8) are refused instantly instead of freezing; malformed DHCP packets are ignored.
+- Automated tests on every build (326 in 10.8).
+
 ## 10.0 — Production release
 - Windows version information embedded in the EXE (Properties → Details).
 - Reproducible builds: isolated build environment with pinned PySide6-Essentials 6.8.3, psutil 6.1.1, PyInstaller 6.11.1.
