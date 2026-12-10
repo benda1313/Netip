@@ -1,5 +1,13 @@
 # Changelog
 
+## 11.0
+- New "control center" main window: tool rail on the left, one search box (site name or IP), "connected now" card with a live gateway ping, Quick IP card (ping / browser / auto-login / identify), sites as cards. Dark by default, light in Settings.
+- Responsive: in a narrow window the cards stack, sites drop to 2 / 1 columns and the rail shows icons only (down to 480 px).
+- Side bar docked to the screen edge (switch site, Quick IP, all tools); can be turned off in Settings.
+- Auto-login works offline with no driver: falls back to the browser's built-in DevTools interface. When online, a matching driver is prepared once a day (Settings can turn this off). Browser windows close after each login unless "keep open" is on.
+- Camera discovery: bigger receive buffer (dozens of cameras answering at once), repeated probe rounds, ONVIF probe types, ports 8899 / 9008, unidentified devices kept in the list.
+- 423 automated tests, including real Edge / Chrome on a clean Windows machine.
+
 ## 10.8
 - Dark mode; NetLogin tab for quick sign-in to device web interfaces (Chrome / Edge / IE).
 - Window fits the screen (also 1366x768 / 125%) and remembers its size and position.

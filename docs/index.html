@@ -231,7 +231,7 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-con
   <span class="tag">Security &amp; privacy</span>
   <h2>Built to be trusted on a customer's network.</h2>
   <ul>
-    <li><b>Nothing leaves your PC.</b> No account, no telemetry, no cloud. Sites, settings and monitoring stay in %APPDATA%\NetIP Pro.</li>
+    <li><b>Nothing leaves your PC.</b> No account, no telemetry, no cloud. Sites, settings and monitoring stay in %APPDATA%\NetIP Pro. The only automatic download: when the PC is online, once a day, a browser driver for auto-login from Microsoft / Google (no data is sent; can be turned off in Settings).</li>
     <li><b>Read-only on switches.</b> SNMP is used to read tables only; NetIP never writes configuration to a switch or router.</li>
     <li><b>Encrypted passwords.</b> The site vault is encrypted with Windows DPAPI and opens only under your Windows user.</li>
     <li><b>Minimal firewall rule.</b> Only inbound UDP for this program, so camera discovery replies get through.</li>
@@ -249,7 +249,7 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-con
       <div class="step"><b>3</b><h3>Add a site</h3><p class="lead" style="margin:6px 0 0;font-size:16px">Name and subnet, then click it.</p></div>
     </div>
     <p class="meta" style="margin-top:22px">Windows SmartScreen may warn because the file isn't signed: "More info" → "Run anyway". Language: Settings → 🌐 Language. Data lives in %APPDATA%\NetIP Pro, not next to the EXE.</p>
-    <p class="meta" style="margin-top:8px;word-break:break-all"><bdi dir="ltr">SHA-256 of NetIP-Pro.exe 10.8: <code>6a538bc24bdd006b8556d6a8db504397deb1cb5dc3f759ffb57821682586bf95</code></bdi></p>
+    <p class="meta" style="margin-top:8px;word-break:break-all"><bdi dir="ltr">SHA-256 of NetIP-Pro.exe 11.0: <code>c296cb0c222099760ae4894dd9378d7c2fd740240b1c57b15913ada6c5a1139e</code></bdi></p>
   </div>
   <div class="box">
     <h3>Keyboard shortcuts</h3>
@@ -273,7 +273,7 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-con
   <details><summary>The switch is managed but SSH is closed. Will it work?</summary><p>Yes. NetIP uses read-only SNMP, which is often open even when SSH is not. If SNMP is closed too: cable hunt, paste the MAC table from the web UI, or "Where am I?" over LLDP. NetIP never writes settings to a switch.</p></details>
   <details><summary>Why doesn't SADP find cameras on another VLAN?</summary><p>SADP, ONVIF and vendor tools send discovery that doesn't cross a router. "Other VLANs" adds a range scan that goes through routing, and reads the router's ARP and MAC tables over SNMP when there's no routing at all.</p></details>
   <details><summary>Windows asks about the firewall. Allow it?</summary><p>Yes, on private networks. When running as admin NetIP also adds its own rule so camera discovery replies get through.</p></details>
-  <details><summary>Where are my sites and passwords stored?</summary><p>In %APPDATA%\NetIP Pro on your PC only. The vault is encrypted with Windows DPAPI and opens only under your user. Nothing is sent to the internet.</p></details>
+  <details><summary>Where are my sites and passwords stored?</summary><p>In %APPDATA%\NetIP Pro on your PC only. The vault is encrypted with Windows DPAPI and opens only under your user. None of your data is sent to the internet.</p></details>
   <details><summary>Does monitoring run when the app is closed?</summary><p>No. It runs while the app is open, including minimized to the tray. For 24/7 monitoring of a site, leave a PC on site running NetIP.</p></details>
   <details><summary>How do I update?</summary><p>Settings → 🔄 Check for updates. If there's a newer version, download the new EXE and replace the old one. Your sites, vault and monitors stay. NetIP only contacts GitHub when you click this.</p></details>
   <details><summary>Windows SmartScreen warns about the file.</summary><p>The EXE isn't code-signed yet, so SmartScreen doesn't recognise it. Click "More info" → "Run anyway". You can compare the file's SHA-256 with the one on this page: in PowerShell run <code>Get-FileHash .\NetIP-Pro.exe</code>.</p></details>
@@ -283,7 +283,7 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-con
 <footer class="band" style="padding-block:28px"><div class="wrap">
   <a class="brand" href="#top"><img src="img/logo.png" alt="">NetIP Pro</a>
   <span>A free tool for CCTV and network technicians</span>
-  <span>Version 10.8 · <a href="https://github.com/benda1313/Netip">GitHub</a> · <a href="privacy.html">Privacy</a> · <a href="he.html" lang="he">עברית</a></span>
+  <span>Version 11.0 · <a href="https://github.com/benda1313/Netip">GitHub</a> · <a href="privacy.html">Privacy</a> · <a href="he.html" lang="he">עברית</a></span>
 </div></footer>
 <script>
 {

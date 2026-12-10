@@ -249,7 +249,7 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-con
       <div class="step"><b>ג</b><h3>מוסיפים אתר</h3><p class="lead" style="margin:6px 0 0;font-size:16px">שם וסגמנט, ולוחצים עליו.</p></div>
     </div>
     <p class="meta" style="margin-top:22px">Windows SmartScreen עלול להזהיר כי הקובץ לא חתום: "מידע נוסף" ואז "הפעל בכל זאת". הנתונים נשמרים ב-<span dir="ltr">%APPDATA%\NetIP Pro</span>, לא ליד הקובץ.</p>
-    <p class="meta" style="margin-top:8px;word-break:break-all"><bdi dir="ltr">SHA-256 של NetIP-Pro.exe גרסה 10.8: <code>6a538bc24bdd006b8556d6a8db504397deb1cb5dc3f759ffb57821682586bf95</code></bdi></p>
+    <p class="meta" style="margin-top:8px;word-break:break-all"><bdi dir="ltr">SHA-256 של NetIP-Pro.exe גרסה 11.0: <code>c296cb0c222099760ae4894dd9378d7c2fd740240b1c57b15913ada6c5a1139e</code></bdi></p>
   </div>
   <div class="box">
     <h3>קיצורי מקלדת</h3>
@@ -273,7 +273,7 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-con
   <details><summary>הסוויץ' מנוהל אבל אין SSH. זה עובד?</summary><p>כן. התוכנה משתמשת ב-SNMP לקריאה בלבד, שפתוח בהרבה סוויצ'ים גם כש-SSH סגור. אם גם SNMP סגור: ציד כבלים, הדבקת טבלת MAC מממשק ה-Web, או "איפה אני?" דרך LLDP. התוכנה אף פעם לא כותבת הגדרות לסוויץ'.</p></details>
   <details><summary>למה SADP לא מוצא מצלמות ב-VLAN אחר?</summary><p>SADP, ONVIF וכלים כמו EZTools שולחים חיפוש שלא עובר ראוטר. בכפתור "VLANים אחרים" יש סריקה לפי טווח שעוברת דרך ניתוב, וקריאה של טבלאות ה-ARP וה-MAC מהראוטר ב-SNMP כשאין ניתוב בכלל.</p></details>
   <details><summary>Windows שואל על חומת אש. לאשר?</summary><p>כן, ברשתות פרטיות. התוכנה גם מוסיפה לעצמה אישור כשהיא רצה כמנהל, כדי שתשובות גילוי המצלמות יגיעו.</p></details>
-  <details><summary>איפה נשמרים האתרים והסיסמאות?</summary><p>ב-<span dir="ltr">%APPDATA%\NetIP Pro</span> במחשב שלך בלבד. הכספת מוצפנת עם DPAPI של Windows ונפתחת רק במשתמש שלך. שום דבר לא נשלח לאינטרנט.</p></details>
+  <details><summary>איפה נשמרים האתרים והסיסמאות?</summary><p>ב-<span dir="ltr">%APPDATA%\NetIP Pro</span> במחשב שלך בלבד. הכספת מוצפנת עם DPAPI של Windows ונפתחת רק במשתמש שלך. שום מידע שלך לא נשלח לאינטרנט. ההורדה האוטומטית היחידה: כשיש אינטרנט, פעם ביום, דרייבר דפדפן לכניסה האוטומטית מהאתר של מיקרוסופט / גוגל (אפשר לכבות בהגדרות).</p></details>
   <details><summary>הניטור עובד כשהתוכנה סגורה?</summary><p>לא. הוא רץ כל עוד התוכנה פתוחה, גם ממוזערת ליד השעון. לניטור קבוע של אתר משאירים מחשב דולק באתר עם התוכנה.</p></details>
   <details><summary>איך מעדכנים?</summary><p>הגדרות ← 🔄 בדוק עדכונים. אם יש גרסה חדשה מורידים את ה-EXE החדש ומחליפים את הישן. האתרים, הכספת והניטור נשארים. התוכנה פונה ל-GitHub רק כשלוחצים על זה.</p></details>
   <details><summary>Windows SmartScreen מזהיר על הקובץ.</summary><p>הקובץ עוד לא חתום דיגיטלית, אז SmartScreen לא מכיר אותו. לוחצים "מידע נוסף" ← "הפעל בכל זאת". אפשר להשוות את טביעת האצבע (SHA-256) לזו שבדף: ב-PowerShell מריצים <code dir="ltr">Get-FileHash .\NetIP-Pro.exe</code>.</p></details>
@@ -283,7 +283,7 @@ footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-con
 <footer class="band" style="padding-block:28px"><div class="wrap">
   <a class="brand" href="#top"><img src="img/logo.png" alt="">NetIP Pro</a>
   <span>כלי חינמי לטכנאי מצלמות ורשתות</span>
-  <span><a href="https://github.com/benda1313/Netip">GitHub</a> · <a href="privacy.html">פרטיות</a> · גרסה 10.8</span>
+  <span><a href="https://github.com/benda1313/Netip">GitHub</a> · <a href="privacy.html">פרטיות</a> · גרסה 11.0</span>
 </div></footer>
 
 <script>
